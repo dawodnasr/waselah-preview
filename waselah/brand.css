@@ -169,7 +169,7 @@
 .mf-logo img,.nav .brand img,img[src$="/waselah-preview/mada/logo.png"]{height:26px!important;width:auto!important}
 .mf-social,.mf-apps,.mf-trust,.mf-view,[data-hero-apps],.ha-app,
 a[href^="https://waselah.sa/#social"],a[href^="https://waselah.sa/#app"]{display:none!important}
-video[poster*="/waselah-preview/videos/"],video[src*="/waselah-preview/videos/"]{visibility:hidden!important}
+video[poster^="/waselah-preview/videos/"],video[src^="/waselah-preview/videos/"]{visibility:hidden!important}
 .dw-marquee{margin-left:0!important;margin-right:0!important;border-radius:0!important}
 #wsl-preview-badge{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:2147483000;
   background:#0B191B;color:#EEF3F3;border:1px solid #0197A6;border-radius:999px;padding:7px 16px;
