@@ -1,0 +1,30 @@
+{
+  "name": "وسيلة — منصة الحلول الرقمية للأعمال",
+  "short_name": "وسيلة",
+  "start_url": "/waselah-preview/",
+  "scope": "/waselah-preview/",
+  "display": "standalone",
+  "background_color": "#0B191B",
+  "theme_color": "#0B191B",
+  "icons": [
+    {
+      "src": "/waselah-preview/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/waselah-preview/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/waselah-preview/brand/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "ar",
+  "dir": "rtl"
+}

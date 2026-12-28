@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ai-employee/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ai-employee.jpg</video:thumbnail_loc>
+      <video:title>شرح موظف ذكاء اصطناعي (AI Employee)</video:title>
+      <video:description>نبني وكيلًا يتولّى مهامًا مكتبية محدّدة بالاسم: فرز الرسائل والرد على المعتاد منها، تنسيق المواعيد، وتجهيز التقارير الدورية. تستلم الوكيل مربوطًا ببريدك وتقويمك مع تقرير أسبوعي بما أنجزه.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ai-employee.mp4</video:content_loc>
+      <video:duration>248</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ai-product-photography/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ai-product-photography.jpg</video:thumbnail_loc>
+      <video:title>شرح تصوير منتجات وفيديو إعلاني بالـ AI</video:title>
+      <video:description>باقة محتوى بصري لمنتجاتك: 40 صورة مولدة بالذكاء الاصطناعي في مشاهد وخلفيات مختلفة، و4 مقاطع إعلانية قصيرة، مصدّرة بمقاسات المتجر والإعلانات. تُوزَّع الصور الأربعون على منتجاتك بالعدد الذي تحدده.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ai-product-photography.mp4</video:content_loc>
+      <video:duration>292</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ai-ugc-video-factory/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ai-ugc-video-factory.jpg</video:thumbnail_loc>
+      <video:title>شرح فيديوهات UGC بالذكاء الاصطناعي</video:title>
+      <video:description>اشتراك شهري ينتج 50 مقطع UGC بشخصيات مولدة بالذكاء الاصطناعي: سيناريو بيعي ونطق عربي وترجمة مكتوبة، بمقاسات ميتا وتيك توك وسناب، جاهزة للرفع في حملاتك الإعلانية.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ai-ugc-video-factory.mp4</video:content_loc>
+      <video:duration>303</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ai-visual-quality-inspection/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ai-visual-quality-inspection.jpg</video:thumbnail_loc>
+      <video:title>شرح فحص الجودة بالكاميرا والذكاء الاصطناعي</video:title>
+      <video:description>كاميرات صناعية ونموذج ذكاء اصطناعي يفحص كل منتج على خط الإنتاج، ويكتشف العيوب تلقائيًا، ويفرز المعيب أو ينبّه المشغّل، مع سجل مصوّر لكل حالة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ai-visual-quality-inspection.mp4</video:content_loc>
+      <video:duration>320</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ai-voice-agents/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ai-voice-agents.jpg</video:thumbnail_loc>
+      <video:title>شرح وكلاء ذكاء اصطناعي + صوت (Voice AI)</video:title>
+      <video:description>نبني وكيلًا يرد على عملائك كتابةً وصوتًا اعتمادًا على معلومات نشاطك أنت لا على معلومات عامة. تستلم الوكيل مربوطًا بقنواتك ورقم اتصال جاهز، ولوحة تعرض نص كل محادثة وتسجيل كل مكالمة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ai-voice-agents.mp4</video:content_loc>
+      <video:duration>272</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/ar-vr-walkthrough/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/ar-vr-walkthrough.jpg</video:thumbnail_loc>
+      <video:title>شرح AR/VR Walkthrough للمشاريع الكبرى</video:title>
+      <video:description>تجربة تنقّل افتراضي داخل مشروعك تُعرض على نظارة VR أو على المتصفح. تستلم التجربة مركّبة وجاهزة للتشغيل في معرض البيع، مع نسخة رابط تُفتح من جوال العميل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/ar-vr-walkthrough.mp4</video:content_loc>
+      <video:duration>269</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/auction-saas-platform/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/auction-saas-platform.jpg</video:thumbnail_loc>
+      <video:title>شرح منصة مزادات إلكترونية (SaaS)</video:title>
+      <video:description>منصة مزادات باسمك: تعرض المعروضات، وتستقبل مزايدات لحظية بمؤقت وحد أدنى للزيادة، وتغلق المزاد وتحصّل من الفائز. تستلمها منشورة مع لوحة إدارة للمعروضات والمزايدين والعمولات.</video:description>
+      <video:content_loc>https://waselah.sa/videos/auction-saas-platform.mp4</video:content_loc>
+      <video:duration>306</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/auto-workshops-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/auto-workshops-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح تطوير أعمال ورش السيارات</video:title>
+      <video:description>باقة لورشة الصيانة: صفحة حجز مواعيد بحسب نوع الخدمة، ملف لكل مركبة يحفظ تاريخ الصيانة، وتذكير آلي بموعد الصيانة القادمة. تستلم النظام مهيأً بخدماتك وأسعارها التقديرية.</video:description>
+      <video:content_loc>https://waselah.sa/videos/auto-workshops-growth.mp4</video:content_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/barbershop-booking-app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/barbershop-booking-app.jpg</video:thumbnail_loc>
+      <video:title>شرح تطبيق حجوزات الصالونات الرجالية</video:title>
+      <video:description>نظام حجز للصالونات: يختار العميل الحلاق ثم الخدمة ثم وقتًا شاغرًا ويؤكد بالدفع، ويصله تذكير قبل الموعد. تستلم لوحة تعرض جدول كل حلاق ونسبة الحضور والإيراد اليومي لكل خدمة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/barbershop-booking-app.mp4</video:content_loc>
+      <video:duration>246</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/beauty-store-connected/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/beauty-store-connected.jpg</video:thumbnail_loc>
+      <video:title>شرح متجر مكياج وتجميل موصول بالمخازن</video:title>
+      <video:description>متجر مكياج وتجميل احترافي على سيرفر خاص بك، مربوط بمنصة مخازن السعودية: تختار منتجات المكياج والتجميل من كتالوجهم، ومخازن تغلّف الطلب وتشحنه إلى عميلك باسم متجرك، دون أن تشتري مخزونًا. يُسلَّم المتجر خلال 5 أيام عمل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/beauty-store-connected.mp4</video:content_loc>
+      <video:duration>330</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/brand-identity-social-design/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/brand-identity-social-design.jpg</video:thumbnail_loc>
+      <video:title>شرح هوية بصرية + تصميم منشورات</video:title>
+      <video:description>تستلم شعارًا بصيغه المفتوحة، ولوحة ألوان وخطوطًا محددة بأكوادها، ودليل استخدام مختصر، ومجموعة قوالب منشورات قابلة للتحرير تنشر بها بنفسك. كل شيء جاهز للطباعة وللنشر الرقمي.</video:description>
+      <video:content_loc>https://waselah.sa/videos/brand-identity-social-design.mp4</video:content_loc>
+      <video:duration>241</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/business-profile-website/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/business-profile-website.jpg</video:thumbnail_loc>
+      <video:title>شرح موقع تعريفي (ملف تجاري رقمي) مع ربط قوقل ماب</video:title>
+      <video:description>موقع تعريفي يشرح نشاطك وخدماتك وبيانات التواصل، على دومين باسمك لمدة سنة واستضافة لمدة شهر، مربوط ببطاقة نشاطك على خرائط قوقل، ومهيّأ لمحركات البحث (SEO) ومحركات الذكاء الاصطناعي (GEO)، مع حسابي إنستغرام وتيك توك ومحتوى إعلاني.</video:description>
+      <video:content_loc>https://waselah.sa/videos/business-profile-website.mp4</video:content_loc>
+      <video:duration>325</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/cad-bim-conversion/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/cad-bim-conversion.jpg</video:thumbnail_loc>
+      <video:title>شرح تحويل المخططات الورقية إلى CAD/BIM وحساب الكميات</video:title>
+      <video:description>نحوّل مخططاتك الورقية والممسوحة إلى ملفات CAD دقيقة أو نماذج BIM ثلاثية الأبعاد، ونستخرج منها جداول الكميات آليًا، فتصبح مخططاتك قابلة للتعديل والتسعير والتنفيذ.</video:description>
+      <video:content_loc>https://waselah.sa/videos/cad-bim-conversion.mp4</video:content_loc>
+      <video:duration>326</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/car-wash-app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/car-wash-app.jpg</video:thumbnail_loc>
+      <video:title>شرح تطبيق مغاسل السيارات</video:title>
+      <video:description>تطبيق جاهز لمغاسل السيارات: يحجز العميل ويدفع ويتابع حالة الطلب، وتدير أنت الفروع والورديات والأسعار من لوحة واحدة. تستلمه منشورًا في المتجرين وقابلًا لإضافة فروع جديدة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/car-wash-app.mp4</video:content_loc>
+      <video:duration>244</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/clinic-ai-platform/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/clinic-ai-platform.jpg</video:thumbnail_loc>
+      <video:title>شرح منصة العيادات الذكية (ClinicAI)</video:title>
+      <video:description>تستلم منصة تشغيل للعيادة على نطاق فرعي باسمك: صفحة حجز عامة، وملف لكل مراجع، ومساعد آلي يتولى الاستفسارات المتكررة، ولوحات بصلاحيات منفصلة لكل دور. التركيب وإدخال البيانات الأولية من طرفنا.</video:description>
+      <video:content_loc>https://waselah.sa/videos/clinic-ai-platform.mp4</video:content_loc>
+      <video:duration>316</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/commercial-3d-visualization/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/commercial-3d-visualization.jpg</video:thumbnail_loc>
+      <video:title>شرح تصور 3D للمشاريع التجارية (Interior Design)</video:title>
+      <video:description>تصور ثلاثي الأبعاد لمحل أو مقهى أو مكتب قبل التنفيذ. تستلم لقطات داخلية للمساحة بتوزيع الأثاث والإضاءة والمواد، مع ملف يوضح المقاسات المعتمدة لتسليمه إلى المقاول.</video:description>
+      <video:content_loc>https://waselah.sa/videos/commercial-3d-visualization.mp4</video:content_loc>
+      <video:duration>254</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/construction-project-tracking/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/construction-project-tracking.jpg</video:thumbnail_loc>
+      <video:title>شرح منصة متابعة المشاريع الإنشائية</video:title>
+      <video:description>منصة تتابع منها مشاريعك الإنشائية: تقارير يومية مصوّرة من الموقع، وجدول زمني ونسب إنجاز، وإدارة المقاولين والمستخلصات، فتعرف حال كل مشروع دون زيارة الموقع.</video:description>
+      <video:content_loc>https://waselah.sa/videos/construction-project-tracking.mp4</video:content_loc>
+      <video:duration>302</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/digital-twins/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/digital-twins.jpg</video:thumbnail_loc>
+      <video:title>شرح التوائم الرقمية (Digital Twins)</video:title>
+      <video:description>نموذج رقمي لموقع تشغيلي واحد لديك، خط إنتاج أو مستودع أو فرع، مبني على أرقام تشغيلك المسجّلة. تستلم النموذج ولوحة متابعة وثلاثة سيناريوهات محاكاة تقيس أثر أي تعديل بالأرقام قبل الالتزام به على الأرض.</video:description>
+      <video:content_loc>https://waselah.sa/videos/digital-twins.mp4</video:content_loc>
+      <video:duration>309</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/dropshipping-store-citizen/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/dropshipping-store-citizen.jpg</video:thumbnail_loc>
+      <video:title>شرح متجر دروبشيبنغ احترافي — مواطن</video:title>
+      <video:description>متجر إلكتروني جاهز للبيع على سيرفر خاص بك، فيه ما يصل إلى 500 منتج رابح مختار حسب مجالك والموسم، مع الدومين والهوية والشعار. المنتجات تتجدد بالذكاء الاصطناعي لتواكب الأكثر مبيعًا، ويُسلَّم المتجر خلال 5 أيام عمل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/dropshipping-store-citizen.mp4</video:content_loc>
+      <video:duration>306</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/dropshipping-store-resident/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/dropshipping-store-resident.jpg</video:thumbnail_loc>
+      <video:title>شرح متجر دروبشيبنغ احترافي — مقيم</video:title>
+      <video:description>متجر إلكتروني جاهز للبيع على سيرفر خاص بك، فيه ما يصل إلى 500 منتج رابح مختار حسب مجالك والموسم، مع الدومين والهوية والشعار. المنتجات تتجدد بالذكاء الاصطناعي لتواكب الأكثر مبيعًا، ويُسلَّم المتجر خلال شهر.</video:description>
+      <video:content_loc>https://waselah.sa/videos/dropshipping-store-resident.mp4</video:content_loc>
+      <video:duration>309</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/engineering-ai-automation/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/engineering-ai-automation.jpg</video:thumbnail_loc>
+      <video:title>شرح أتمتة المهام الهندسية والصناعية</video:title>
+      <video:description>فريق وكلاء ذكاء اصطناعي يعمل داخل برامجك الهندسية وأنظمتك على مدار الساعة، فينجز المهام الطويلة المتكررة ويفرز الملفات والبيانات، والنظام ملكك بالكامل. للمصانع والشركات والمكاتب الهندسية.</video:description>
+      <video:content_loc>https://waselah.sa/videos/engineering-ai-automation.mp4</video:content_loc>
+      <video:duration>255</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/factory-inventory-barcode/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/factory-inventory-barcode.jpg</video:thumbnail_loc>
+      <video:title>شرح نظام مخزون المصنع والمواد الخام بالباركود</video:title>
+      <video:description>نظام مخزون للمواد الخام ومستلزمات الإنتاج والمنتج التام، يعمل بالباركود من الاستلام إلى الصرف للإنتاج، مع أرصدة لحظية وتنبيهات إعادة الطلب.</video:description>
+      <video:content_loc>https://waselah.sa/videos/factory-inventory-barcode.mp4</video:content_loc>
+      <video:duration>302</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/factory-preventive-maintenance/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/factory-preventive-maintenance.jpg</video:thumbnail_loc>
+      <video:title>شرح نظام الصيانة الوقائية للمصانع</video:title>
+      <video:description>نظام يدير صيانة معدات مصنعك: جداول صيانة دورية، وأوامر عمل للفنيين، ومخزون قطع الغيار، وسجل كامل لكل معدة، فتقل الأعطال المفاجئة وتوقفات الإنتاج.</video:description>
+      <video:content_loc>https://waselah.sa/videos/factory-preventive-maintenance.mp4</video:content_loc>
+      <video:duration>290</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/factory-website-catalog/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/factory-website-catalog.jpg</video:thumbnail_loc>
+      <video:title>شرح موقع وكتالوج منتجات للمصنع مع طلب عرض سعر</video:title>
+      <video:description>موقع احترافي لمصنعك يعرض منتجاته بمواصفاتها الفنية في كتالوج منظم، مع نموذج يطلب منه التاجر والموزع عرض سعر، فتصل الطلبات إلى فريق المبيعات منظمة وجاهزة للمتابعة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/factory-website-catalog.mp4</video:content_loc>
+      <video:duration>274</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/gohighlevel-white-label/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/gohighlevel-white-label.jpg</video:thumbnail_loc>
+      <video:title>شرح GoHighLevel بعلامتك (بعلامتك الخاصة)</video:title>
+      <video:description>نجهّز لك نظام إدارة عملاء مع أتمتة وصفحات بيع، مبنيًا على GoHighLevel ويعمل باسمك ونطاقك وشعارك. تستلم المنصة مهيّأة مع حسابات عملائك الأولى وقوالب جاهزة وباقات اشتراك بأسعار تحدّدها أنت.</video:description>
+      <video:content_loc>https://waselah.sa/videos/gohighlevel-white-label.mp4</video:content_loc>
+      <video:duration>242</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/industrial-safety-system/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/industrial-safety-system.jpg</video:thumbnail_loc>
+      <video:title>شرح نظام السلامة المهنية للمصانع</video:title>
+      <video:description>نظام متكامل للسلامة المهنية: بلاغات الحوادث والمخاطر، وتصاريح العمل الخطرة، وكاميرات بالذكاء الاصطناعي تتأكد من ارتداء الخوذة والسترة وتنبّه فورًا عند المخالفة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/industrial-safety-system.mp4</video:content_loc>
+      <video:duration>297</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/influencer-ugc-campaigns/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/influencer-ugc-campaigns.jpg</video:thumbnail_loc>
+      <video:title>شرح حملات المؤثرين أو ممثل إعلاني لمنتجك (UGC + فيديو)</video:title>
+      <video:description>حملة مؤثرين تُنفذ بالكامل نيابة عنك: ترشيح حسابات مؤثرين بأرقام حقيقية أو ممثل إعلاني يقدّم منتجك، وتعاقد وتنسيق، وثمانية مقاطع UGC عمودية، وتقرير بأرقام كل مقطع بعد انتهاء الحملة. الملفات تبقى لك للاستخدام في إعلاناتك.</video:description>
+      <video:content_loc>https://waselah.sa/videos/influencer-ugc-campaigns.mp4</video:content_loc>
+      <video:duration>249</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/laundry-tailoring-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/laundry-tailoring-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح تطوير أعمال مغاسل الملابس والخياطة</video:title>
+      <video:description>باقة للمغسلة أو محل الخياطة: صفحة طلب استلام وتوصيل بجدولة وقت، إيصال رقمي بعدد القطع والسعر، وإشعار جاهزية الطلب. تستلم النظام مهيأً بقائمة خدماتك وأسعارها وأحياء التغطية.</video:description>
+      <video:content_loc>https://waselah.sa/videos/laundry-tailoring-growth.mp4</video:content_loc>
+      <video:duration>232</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/medical-centers-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/medical-centers-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح تطوير أعمال المراكز الطبية</video:title>
+      <video:description>باقة رقمنة لعيادة أو مركز طبي: موقع بصفحات الأطباء والخدمات، نظام حجز مواعيد متصل بتقويم العيادة، ورسائل تذكير آلية قبل الموعد. تستلم النظام مركّبًا وجاهزًا للاستقبال مع تدريب لموظفي الاستقبال.</video:description>
+      <video:content_loc>https://waselah.sa/videos/medical-centers-growth.mp4</video:content_loc>
+      <video:duration>252</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/membership-club-platform/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/membership-club-platform.jpg</video:thumbnail_loc>
+      <video:title>شرح منصة اشتراكات الأعضاء للنوادي (جيم وسبا)</video:title>
+      <video:description>موقع وتطبيق لناديك يشترك منهما الأعضاء شهريًا ويدفعون ويجددون ويحجزون، ولوحة واحدة تضيف منها العروض والخصومات والكوبونات. للأندية الرياضية والجيم والسبا والأكاديميات وكل نشاط يعمل بالعضويات.</video:description>
+      <video:content_loc>https://waselah.sa/videos/membership-club-platform.mp4</video:content_loc>
+      <video:duration>369</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/mobile-app-android-ios/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/mobile-app-android-ios.jpg</video:thumbnail_loc>
+      <video:title>شرح تطبيق جوال (Android + iOS)</video:title>
+      <video:description>تطبيق واحد يُبنى مرة وينشر لنظامي أندرويد وiOS، بحساب مستخدم وإشعارات ودفع إلكتروني. تستلمه منشورًا في المتجرين مع لوحة تحكم تدير منها المحتوى والمستخدمين والإشعارات دون الرجوع إلينا.</video:description>
+      <video:content_loc>https://waselah.sa/videos/mobile-app-android-ios.mp4</video:content_loc>
+      <video:duration>277</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/paid-ads-management/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/paid-ads-management.jpg</video:thumbnail_loc>
+      <video:title>شرح إدارة حملاتك المموّلة (Google / Meta / TikTok)</video:title>
+      <video:description>إدارة شهرية لحسابك الإعلاني على جوجل أو ميتا أو تيك توك: بناء الحملات، وكتابة النصوص، وضبط التتبع، وتحسين مستمر مدعوم بالذكاء الاصطناعي، وتقرير شهري بالتكلفة لكل نتيجة. ميزانية الإعلان تُدفع منك مباشرة للمنصة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/paid-ads-management.mp4</video:content_loc>
+      <video:duration>245</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/patient-acquisition-ads/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/patient-acquisition-ads.jpg</video:thumbnail_loc>
+      <video:title>شرح استهداف المرضى المحتملين</video:title>
+      <video:description>تستلم حملتين إعلانيتين على منصتين تناسبان عيادتك، بدائرة استهداف محددة بالكيلومترات حول الفرع، ومواد مراجَعة تحريرياً قبل النشر، ولوحة تربط الإنفاق بعدد طلبات الحجز. ميزانية المنصات تُدفع مباشرة ولا تدخل في السعر.</video:description>
+      <video:content_loc>https://waselah.sa/videos/patient-acquisition-ads.mp4</video:content_loc>
+      <video:duration>275</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/patient-follow-up-whatsapp/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/patient-follow-up-whatsapp.jpg</video:thumbnail_loc>
+      <video:title>شرح متابعة المرضى بعد الزيارة</video:title>
+      <video:description>تستلم أتمتة واتساب تعمل بعد كل زيارة على ثلاث مراحل: سؤال عن حالة المراجع، ثم رابط لكتابة تقييم على خرائط قوقل، ثم تذكير بموعد المتابعة في الوقت الذي يحدده الطبيب لكل إجراء.</video:description>
+      <video:content_loc>https://waselah.sa/videos/patient-follow-up-whatsapp.mp4</video:content_loc>
+      <video:duration>252</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/perfume-business-turnkey/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/perfume-business-turnkey.jpg</video:thumbnail_loc>
+      <video:title>شرح مشروع عطور جاهز للتشغيل</video:title>
+      <video:description>مشروع عطور كامل باسمك: تختار زيوتك من أفضل عشر عينات نرشّحها لك، ونجهّز خط الإنتاج بالزجاجة والغطاء، ونصمّم الهوية، ونطلق متجرك الإلكتروني مربوطًا بالدفع والشحن، مع حسابات التواصل ومحتوى إعلاني. يُسلَّم خلال 3 أسابيع.</video:description>
+      <video:content_loc>https://waselah.sa/videos/perfume-business-turnkey.mp4</video:content_loc>
+      <video:duration>255</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/perfume-store-connected/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/perfume-store-connected.jpg</video:thumbnail_loc>
+      <video:title>شرح متجر عطور موصول بالمخازن</video:title>
+      <video:description>متجر عطور احترافي على سيرفر خاص بك، مربوط بمنصة مخازن السعودية: تختار العطور من كتالوجهم، ومخازن تغلّف الطلب وتشحنه إلى عميلك باسم متجرك، دون أن تشتري مخزونًا. يُسلَّم المتجر خلال 5 أيام عمل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/perfume-store-connected.mp4</video:content_loc>
+      <video:duration>319</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/preorder-platform/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/preorder-platform.jpg</video:thumbnail_loc>
+      <video:title>شرح منصة الطلب المسبق (Pre-Order)</video:title>
+      <video:description>متجر إلكتروني متكامل على سيرفر خاص بك، فيه نظام طلب مسبق: تعرض منتجاتك قبل إنتاجها، وتجمع الدفع كاملًا أو عربونًا، مع عدّاد كمية وموعد إغلاق ولوحة تُظهر الطلبات والمبالغ فور تسجيلها. تعرف الكمية المطلوبة قبل أن تدفع للمصنع.</video:description>
+      <video:content_loc>https://waselah.sa/videos/preorder-platform.mp4</video:content_loc>
+      <video:duration>326</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/proactive-development-proposals/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/proactive-development-proposals.jpg</video:thumbnail_loc>
+      <video:title>شرح عروض تطويرية للملاك (Proactive Proposals)</video:title>
+      <video:description>خدمة مخصصة لمالك أرض أو عقار غير مستغل. يدرس الفريق الموقع والسوق المحيط، ثم تستلم تصورًا تطويريًا مكتوبًا مع خيارات استخدام وتقدير مبدئي للتكلفة والعائد وملف عرض جاهز لمشاركته مع الشركاء.</video:description>
+      <video:content_loc>https://waselah.sa/videos/proactive-development-proposals.mp4</video:content_loc>
+      <video:duration>269</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/product-listing-service/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/product-listing-service.jpg</video:thumbnail_loc>
+      <video:title>شرح خدمة إضافة المنتجات على أي منصة</video:title>
+      <video:description>رفع حتى 500 منتج على سلة أو زد أو شوبيفاي أو أمازون أو نون، بوصف عربي مكتوب لكل منتج وصور موحّدة المقاس وتصنيفات ومتغيرات مضبوطة وعناوين مهيّأة لكلمات البحث داخل المنصة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/product-listing-service.mp4</video:content_loc>
+      <video:duration>276</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/production-monitoring-oee/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/production-monitoring-oee.jpg</video:thumbnail_loc>
+      <video:title>شرح لوحة مراقبة الإنتاج وكفاءة المعدات</video:title>
+      <video:description>لوحة مباشرة مربوطة بالآلات والحساسات تعرض الإنتاج لحظة بلحظة، وتحسب كفاءة المعدات الشاملة (OEE)، وتسجّل أسباب التوقف، فتعرف أين يضيع وقت مصنعك.</video:description>
+      <video:content_loc>https://waselah.sa/videos/production-monitoring-oee.mp4</video:content_loc>
+      <video:duration>274</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/professional-full-website/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/professional-full-website.jpg</video:thumbnail_loc>
+      <video:title>شرح موقع إلكتروني احترافي متكامل</video:title>
+      <video:description>موقع احترافي متعدد الصفحات لبيع خدماتك: يعرض العميل الخدمة ويطلبها ويدفع من الموقع مباشرة، مع لوحة تحكم تدير منها المحتوى والطلبات. مهيّأ لمحركات البحث (SEO) ولمحركات الذكاء الاصطناعي (GEO)، وبدرجة سرعة مقاسة في تقرير التسليم.</video:description>
+      <video:content_loc>https://waselah.sa/videos/professional-full-website.mp4</video:content_loc>
+      <video:duration>332</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/property-management-app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/property-management-app.jpg</video:thumbnail_loc>
+      <video:title>شرح تطبيق إدارة العقارات والإيجارات</video:title>
+      <video:description>نظام واحد يربط كل وحدة بمستأجرها وعقدها ودفعاتها وسجل صيانتها. تستلمه محمّلًا ببيانات محفظتك العقارية، مع بوابة يدفع منها المستأجر ويرفع طلب صيانة ويتابع حالته خطوة بخطوة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/property-management-app.mp4</video:content_loc>
+      <video:duration>297</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/public-facilities-3d/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/public-facilities-3d.jpg</video:thumbnail_loc>
+      <video:title>شرح الاستشارات التصورية لتطوير المرافق العامة</video:title>
+      <video:description>خدمة تصور بصري لمشروع مرفق عام: حديقة أو ميدان أو ممشى. تستلم نموذجًا ثلاثي الأبعاد ولقطات مرئية ومقطع محاكاة، إضافة إلى ملف عرض مرتب لتقديمه إلى الجهة صاحبة القرار.</video:description>
+      <video:content_loc>https://waselah.sa/videos/public-facilities-3d.mp4</video:content_loc>
+      <video:duration>279</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/real-estate-dev-consulting/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/real-estate-dev-consulting.jpg</video:thumbnail_loc>
+      <video:title>شرح الاستشارات التصورية للتطوير العقاري</video:title>
+      <video:description>خدمة لمالك يريد قرارًا مبنيًا على أرقام قبل أن يطوّر أرضه أو مبناه. تستلم دراسة جدوى مبدئية بثلاثة استخدامات مقارنة، ومخططًا كتليًا، وجدول تنفيذ مقسمًا على مراحل بتواريخ وتكاليف.</video:description>
+      <video:content_loc>https://waselah.sa/videos/real-estate-dev-consulting.mp4</video:content_loc>
+      <video:duration>284</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/restaurants-cafes-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/restaurants-cafes-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح تطوير أعمال المطاعم والمقاهي</video:title>
+      <video:description>باقة للمطعم أو المقهى: موقع بمنيو رقمي وصفحات فروع، نظام استقبال طلبات، ورد آلي على واتساب للطلبات والاستفسارات. تستلم المنيو مرفوعًا كاملًا والنظام مربوطًا برقم المطعم.</video:description>
+      <video:content_loc>https://waselah.sa/videos/restaurants-cafes-growth.mp4</video:content_loc>
+      <video:duration>237</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/retail-delivery-app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/retail-delivery-app.jpg</video:thumbnail_loc>
+      <video:title>شرح تطبيق توصيل لسلاسل التجزئة</video:title>
+      <video:description>تطبيق للعميل، وتطبيق للفرع، وتطبيق للمندوب، وموقع ولوحة إدارة، كلها مربوطة بمخزونك لحظة بلحظة. العميل يطلب من الفرع الأقرب، والكمية في التطبيق هي الكمية على الرف.</video:description>
+      <video:content_loc>https://waselah.sa/videos/retail-delivery-app.mp4</video:content_loc>
+      <video:duration>358</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/salon-booking-whatsapp/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/salon-booking-whatsapp.jpg</video:thumbnail_loc>
+      <video:title>شرح نظام حجز ذكي + واتساب للصالونات</video:title>
+      <video:description>تستلم صفحة حجز باسم الصالون تعمل طوال اليوم، مربوطة برقم واتساب يرسل تأكيد الموعد وتذكيراً قبل موعده، ولوحة تعرض جدول كل موظفة على حدة. الإعداد والربط والتشغيل يتم من طرفنا.</video:description>
+      <video:content_loc>https://waselah.sa/videos/salon-booking-whatsapp.mp4</video:content_loc>
+      <video:duration>260</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/salons-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/salons-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح تطوير أعمال الصالونات (رجالي/نسائي)</video:title>
+      <video:description>باقة للصالون الرجالي أو النسائي: صفحة حجز تعرض الخدمات والأوقات المتاحة، رسائل تأكيد وتذكير تصل على واتساب، وسجل عملاء يتتبع الزيارات. تستلم النظام مهيأً بخدماتك وأسعارك وأوقات موظفيك.</video:description>
+      <video:content_loc>https://waselah.sa/videos/salons-growth.mp4</video:content_loc>
+      <video:duration>235</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/seo-geo-optimization/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/seo-geo-optimization.jpg</video:thumbnail_loc>
+      <video:title>شرح تحسين الظهور SEO + GEO</video:title>
+      <video:description>تحسين متواصل لظهور موقعك لمدة 3 أشهر، بالتنفيذ لا بالاقتراح: إصلاحات السرعة والبنية، وبيانات منظمة، وصفحات مكتوبة بصيغة تقتبس منها أدوات الذكاء الاصطناعي، وملف llms.txt، مع قياس وتقرير كل شهر. التنفيذ يتم على موقعك مباشرة.</video:description>
+      <video:content_loc>https://waselah.sa/videos/seo-geo-optimization.mp4</video:content_loc>
+      <video:duration>351</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/smart-chatbot/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/smart-chatbot.jpg</video:thumbnail_loc>
+      <video:title>شرح روبوت دردشة ذكي (Chatbot)</video:title>
+      <video:description>نركّب على موقعك روبوت محادثة يقرأ من صفحاتك ومنتجاتك، يرد على الزائر خلال ثوانٍ، يأخذ بياناته، ويحوّله إلى طلب. تستلم الروبوت شغّالًا مع لوحة تعرض المحادثات والعملاء المحتملين.</video:description>
+      <video:content_loc>https://waselah.sa/videos/smart-chatbot.mp4</video:content_loc>
+      <video:duration>261</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/smart-factory-transformation/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/smart-factory-transformation.jpg</video:thumbnail_loc>
+      <video:title>شرح التحول إلى المصنع الذكي وتجهيز المصنع لبرنامج «مصانع المستقبل»</video:title>
+      <video:description>نقيّم جاهزية مصنعك الرقمية، ونضع خارطة تحول إلى المصنع الذكي، ونجهّز المتطلبات والأنظمة التي تؤهلك للتقدم إلى برنامج «مصانع المستقبل»، ثم ننفّذ مشاريع التحول على مراحل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/smart-factory-transformation.mp4</video:content_loc>
+      <video:duration>313</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/social-media-management/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/social-media-management.jpg</video:thumbnail_loc>
+      <video:title>شرح إدارة منصات التواصل (شهري)</video:title>
+      <video:description>اشتراك شهري تستلم فيه خطة محتوى معتمدة قبل بداية الشهر، ومنشورات مصممة بهوية موحدة، ونشرًا مؤتمتًا ومجدولًا على منصاتك، وتحليلًا لأداء المنشورات بالذكاء الاصطناعي، وردًا على التعليقات والرسائل، وتقرير أرقام في نهاية الشهر. الحسابات تبقى ملكك بالكامل.</video:description>
+      <video:content_loc>https://waselah.sa/videos/social-media-management.mp4</video:content_loc>
+      <video:duration>254</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/startup-mvp-build/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/startup-mvp-build.jpg</video:thumbnail_loc>
+      <video:title>شرح بناء MVP لرواد الأعمال</video:title>
+      <video:description>نسخة أولى عاملة من فكرتك، محصورة في المسار الواحد الذي يثبت وجود طلب. تستلمها منشورة على رابط يعمل، بتسجيل مستخدمين حقيقي ودفع مفعّل ولوحة تعرض أرقام الاستخدام الأولى.</video:description>
+      <video:content_loc>https://waselah.sa/videos/startup-mvp-build.mp4</video:content_loc>
+      <video:duration>257</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/tiktok-growth/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/tiktok-growth.jpg</video:thumbnail_loc>
+      <video:title>شرح نمو حساب تيك توك (شهري)</video:title>
+      <video:description>اشتراك شهري يقوم على الاختبار: 30 مقطعًا يُنشر ويُقاس، وتصنيف أسبوعي للصيغ حسب نسبة المشاهدة، وإعادة إنتاج ما تجاوز الحد المتفق عليه. تستلم الملفات وتقرير الأرقام شهريًا.</video:description>
+      <video:content_loc>https://waselah.sa/videos/tiktok-growth.mp4</video:content_loc>
+      <video:duration>246</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/unified-inbox/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/unified-inbox.jpg</video:thumbnail_loc>
+      <video:title>شرح نظام رسائل موحّد (Unified Inbox)</video:title>
+      <video:description>شاشة واحدة يعمل عليها فريقك بدل أربعة تطبيقات: رسائل واتساب وإنستغرام وتلغرام وبريد العمل تصل إليها كلها. تستلم النظام مربوطًا بحساباتك، والمحادثات موزّعة على الفريق بصلاحيات واضحة، وكل عميل أمامك بسجلّه السابق.</video:description>
+      <video:content_loc>https://waselah.sa/videos/unified-inbox.mp4</video:content_loc>
+      <video:duration>228</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/villa-3d-modeling/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/villa-3d-modeling.jpg</video:thumbnail_loc>
+      <video:title>شرح نمذجة معمارية للفلل والمجمعات</video:title>
+      <video:description>نمذجة ثلاثية الأبعاد لفيلا أو مجمع سكني انطلاقًا من مخططاتك. تستلم لقطات خارجية نهارية وليلية، ومقطعًا متحركًا يمر على المشروع، وملفات بدقة مناسبة للطباعة والعرض على العملاء.</video:description>
+      <video:content_loc>https://waselah.sa/videos/villa-3d-modeling.mp4</video:content_loc>
+      <video:duration>257</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/webflow-framer-websites/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/webflow-framer-websites.jpg</video:thumbnail_loc>
+      <video:title>شرح مواقع Webflow / Framer + انميشن</video:title>
+      <video:description>موقع مبني على Webflow أو Framer بحركة مدروسة على العناصر والانتقالات. تستلمه على نطاقك مع صلاحية تحرير كاملة، فتعدّل النصوص والصور وتضيف صفحات بنفسك دون مبرمج.</video:description>
+      <video:content_loc>https://waselah.sa/videos/webflow-framer-websites.mp4</video:content_loc>
+      <video:duration>277</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/website-app-bundle/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/website-app-bundle.jpg</video:thumbnail_loc>
+      <video:title>شرح باقة موقع + تطبيق جوال</video:title>
+      <video:description>موقع وتطبيق جوال يعملان على قاعدة بيانات واحدة ولوحة إدارة واحدة. تحدّث المحتوى أو الأسعار مرة فتظهر في المنصتين، والموقع مهيّأ لمحركات البحث (SEO) ولمحركات الذكاء الاصطناعي (GEO)، وتستلم التطبيق منشورًا في متجري أبل وقوقل تحت حساب باسمك.</video:description>
+      <video:content_loc>https://waselah.sa/videos/website-app-bundle.mp4</video:content_loc>
+      <video:duration>313</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/whatsapp-arabic-sales-agent/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/whatsapp-arabic-sales-agent.jpg</video:thumbnail_loc>
+      <video:title>شرح وكيل واتساب للمبيعات (بالعربي)</video:title>
+      <video:description>وكيل يبيع على الواتساب بالعربية: يفهم طلب العميل، يرشّح له المنتج، يأخذ الطلب، ويتابع من لم يكمل شراءه. تستلمه مربوطًا بمتجرك مع تقرير أسبوعي بالطلبات التي أغلقها.</video:description>
+      <video:content_loc>https://waselah.sa/videos/whatsapp-arabic-sales-agent.mp4</video:content_loc>
+      <video:duration>262</video:duration>
+      <video:publication_date>2026-12-13T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/whatsapp-business-ai/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/whatsapp-business-ai.jpg</video:thumbnail_loc>
+      <video:title>شرح واتساب بيزنس + ذكاء اصطناعي</video:title>
+      <video:description>نحوّل رقم واتساب بيزنس إلى قناة بيع تعمل بلا انتظار: ترد على السؤال، تعرض المنتج المناسب من متجرك، وتأخذ الطلب مع رابط الدفع. تستلم الرقم موثّقًا والردود مربوطة بمخزونك.</video:description>
+      <video:content_loc>https://waselah.sa/videos/whatsapp-business-ai.mp4</video:content_loc>
+      <video:duration>254</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/x-twitter-growth-monetization/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/x-twitter-growth-monetization.jpg</video:thumbnail_loc>
+      <video:title>شرح نمو حساب تويتر (شهري)</video:title>
+      <video:description>اشتراك شهري لتشغيل حسابك على تويتر (X): منشور يومي مكتوب بأسلوبك بعد اعتمادك، وسلاسل أسبوعية، وتفاعل موجه مع حسابات مجالك، وتقرير أرقام شهري. بلا شراء متابعين.</video:description>
+      <video:content_loc>https://waselah.sa/videos/x-twitter-growth-monetization.mp4</video:content_loc>
+      <video:duration>222</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://waselah.sa/%D8%B4%D8%B1%D8%AD/youtube-shorts-factory/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://waselah.sa/videos/youtube-shorts-factory.jpg</video:thumbnail_loc>
+      <video:title>شرح مصنع YouTube Shorts</video:title>
+      <video:description>اشتراك شهري تستلم فيه 30 مقطع شورتس جاهزًا: سيناريو ومونتاج وغلاف وعنوان ووصف يستهدفان كلمات بحث حقيقية، مع جدولة النشر على قناتك ومتابعة أرقام كل مقطع. الملفات الأصلية تُسلّم نهاية كل شهر.</video:description>
+      <video:content_loc>https://waselah.sa/videos/youtube-shorts-factory.mp4</video:content_loc>
+      <video:duration>223</video:duration>
+      <video:publication_date>2026-12-21T12:00:00+03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:live>no</video:live>
+    </video:video>
+  </url>
+</urlset>
