@@ -181,3 +181,15 @@ video[poster^="/waselah-preview/videos/"],video[src^="/waselah-preview/videos/"]
   font:500 12px/1.5 "IBM Plex Sans Arabic",system-ui,sans-serif;white-space:nowrap;
   box-shadow:0 8px 24px rgba(0,0,0,.35);pointer-events:none}
 #wsl-preview-badge b{color:#F18426;font-weight:600}
+/* «مدعوم بالذكاء الاصطناعي»: one solid orange, the logo's (owner, 2026-12-29) */
+.tag.ai,.product-ai,span.ai{background:#F07C00!important;background-image:none!important;color:#fff!important;border:0!important;box-shadow:none!important;animation:none!important}
+.tag.ai i,span.ai i,.product-ai::before{color:#fff!important}
+.ticks li.ai,.wrap .ticks li.ai,.ticks li.ai i{color:#F07C00!important}
+/* listing cards on department and other generated pages: white, like the home page's «الأكثر طلبًا» cards (owner, 2026-12-29) */
+.card{background:#fff!important;border:1px solid rgba(13,27,29,.12)!important;border-radius:20px;box-shadow:0 1px 2px rgba(13,27,29,.05),0 10px 26px -18px rgba(13,27,29,.35)}
+.card h3,.card h3 a{color:#0D1B1D!important}
+.card p{color:#566B6E!important}
+.card .tag:not(.ai){background:rgba(1,151,166,.1)!important;color:#0D1B1D!important;border:0!important}
+.card .tag:not(.ai) .riyal{color:#027A87!important}
+.card.link:hover{background:#fff!important;border-color:#F07C00!important}
+.card-img{border-bottom:1px solid rgba(13,27,29,.08)!important}
